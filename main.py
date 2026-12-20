@@ -1,4 +1,4 @@
-"""One-line alarm clock review (132 chars), written to entry.txt at runtime."""
+"""One-line alarm clock review (132 chars), written to entry.txt when run."""
 import os
 
 LINE = "★☆☆☆☆ Its 6:30 shriek raises the dead, then politely offers snooze—like a kidnapper asking if I want nine more minutes of captivity."
